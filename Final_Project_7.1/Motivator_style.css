@@ -1,0 +1,56 @@
+/* Apply base styles to the body */
+body {
+  font-family: Arial, sans-serif;   /* Use clean, readable font */
+  background-color: #FFF8F0;        /* Light background color */
+  display: flex;                     /* Center container horizontally & vertically */
+  justify-content: center;
+  align-items: center;
+  height: 100vh;                     /* Full viewport height */
+  margin: 0;                         /* Remove default margin */
+}
+
+/* Main container styling */
+.container {
+  text-align: center;                /* Center all text inside */
+  padding: 20px;                     /* Inner spacing */
+  border: 2px solid #FF912C;        /* Border using course color */
+  border-radius: 12px;               /* Rounded corners */
+  max-width: 600px;                  /* Prevent container from being too wide */
+  background-color: white;           /* White background for contrast */
+}
+
+/* Title styling */
+h1 {
+  color: #FF912C;                    /* Course color for title */
+}
+
+/* Quote paragraph styling */
+.quote {
+  font-size: 1.5em;                  /* Slightly larger text for emphasis */
+  margin: 20px 0;                    /* Vertical spacing */
+}
+
+/* Action paragraph styling */
+.action {
+  font-size: 1.2em;                  /* Slightly smaller than quote */
+  font-style: italic;                /* Italic for emphasis */
+  margin: 15px 0;                    /* Vertical spacing */
+  color: #333;                       /* Dark gray text for readability */
+}
+
+/* Button styling */
+button {
+  background-color: #FF912C;         /* Course color background */
+  color: white;                      /* White text */
+  border: none;                      /* Remove default border */
+  padding: 10px 20px;                /* Inner spacing */
+  border-radius: 8px;                /* Rounded corners */
+  cursor: pointer;                   /* Show pointer on hover */
+  font-size: 1em;                    /* Normal font size */
+}
+
+/* Button hover effect */
+button:hover {
+  opacity: 0.9;                      /* Slight fade effect on hover */
+}
+
